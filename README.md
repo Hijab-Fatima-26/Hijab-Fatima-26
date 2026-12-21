@@ -86,9 +86,7 @@ int main() {
 
 ## 🌸 Projects I've Built
 
-<div align="center">
-<i>A little creativity, a lot of debugging, and plenty of coffee.</i>
-</div>
+<div align="center"> \<i>A little creativity, a lot of debugging, and plenty of coffee.\</i> \</div>
 
 <br/>
 
@@ -96,22 +94,20 @@ int main() {
 
 <div align="center">
 
-<a href="https://github.com/Hijab-Fatima-26/Project-Doom">
-<img width="90%" src="https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26&repo=Project-Doom&bg_color=ffffff&title_color=C56F91&text_color=777777&icon_color=D987A7&border_color=EBC5D5&border_radius=12&hide_border=false" />
+<a href="[https://github.com/Hijab-Fatima-26/Project-Doom](https://github.com/Hijab-Fatima-26/Project-Doom)">
+<img width="65%" src="[https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26&repo=Project-Doom&bg_color=ffffff&title_color=C56F91&text_color=888888&icon_color=D987A7&border_color=EBC5D5&border_radius=10&hide_border=false&show_owner=false](https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26\&repo=Project-Doom\&bg_color=ffffff\&title_color=C56F91\&text_color=888888\&icon_color=D987A7\&border_color=EBC5D5\&border_radius=10\&hide_border=false\&show_owner=false)" />
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/C%2B%2B-C56F91?style=flat-square&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/SFML-C56F91?style=flat-square&logo=sfml&logoColor=white" />
-<img src="https://img.shields.io/badge/Game%20Development-C56F91?style=flat-square&logo=gamedeveloper&logoColor=white" />
+<sub> <img src="[https://img.shields.io/badge/C%2B%2B-C56F91?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C%2B%2B-C56F91?style=flat-square\&logo=cplusplus\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/SFML-C56F91?style=flat-square&logo=sfml&logoColor=white](https://img.shields.io/badge/SFML-C56F91?style=flat-square\&logo=sfml\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Game%20Development-C56F91?style=flat-square](https://img.shields.io/badge/Game%20Development-C56F91?style=flat-square)" /> \</sub>
 
 </div>
 
 A multi-level 2D action platformer developed in C++ using SFML, featuring animated characters, enemies, weapons, interactive environments and custom gameplay mechanics.
 
-| ⚔️ Combat System | 👾 Enemy AI | 🌍 Multiple Levels |
-|:---:|:---:|:---:|
+|          ⚔️ Combat System         |        👾 Enemy AI        |         🌍 Multiple Levels         |
+| :-------------------------------: | :-----------------------: | :--------------------------------: |
 | Weapons, projectiles and grenades | Different enemy behaviors | Distinct environments and gameplay |
 
 <div align="center">
@@ -120,40 +116,36 @@ A multi-level 2D action platformer developed in C++ using SFML, featuring animat
 
 Primary Developer & Technical Lead
 
-<sub>Project planning · Code integration · Debugging · Core implementation · Testing</sub>
+<sub>Project planning · Code integration · Debugging · Core implementation · Testing\</sub>
 
 <br/>
 
-<a href="https://github.com/Hijab-Fatima-26/Project-Doom">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge&logo=github&logoColor=white" />
+<a href="[https://github.com/Hijab-Fatima-26/Project-Doom](https://github.com/Hijab-Fatima-26/Project-Doom)">
+<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge\&logo=github\&logoColor=white)" />
 </a>
 
 </div>
 
 <br/>
-<hr style="border: 1px solid #EBC5D5;"/>
-<br/>
+
+---
 
 ### 🧭 02 / CAMPUSNAV
 
 <div align="center">
 
-<a href="https://github.com/Hijab-Fatima-26/CampusNav">
-<img width="90%" src="https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26&repo=CampusNav&bg_color=ffffff&title_color=C56F91&text_color=777777&icon_color=D987A7&border_color=EBC5D5&border_radius=12&hide_border=false" />
-</a>
+<a href="[https://github.com/Hijab-Fatima-26/CampusNav](https://github.com/Hijab-Fatima-26/CampusNav)"> \<img width="65%" src="[https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26&repo=CampusNav&bg_color=ffffff&title_color=C56F91&text_color=888888&icon_color=D987A7&border_color=EBC5D5&border_radius=10&hide_border=false&show_owner=false](https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26\&repo=CampusNav\&bg_color=ffffff\&title_color=C56F91\&text_color=888888\&icon_color=D987A7\&border_color=EBC5D5\&border_radius=10\&hide_border=false\&show_owner=false)" /> </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/HTML-C56F91?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS-C56F91?style=flat-square&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-C56F91?style=flat-square&logo=javascript&logoColor=white" />
+<sub> \<img src="[https://img.shields.io/badge/HTML-C56F91?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML-C56F91?style=flat-square\&logo=html5\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/CSS-C56F91?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS-C56F91?style=flat-square\&logo=css3\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/JavaScript-C56F91?style=flat-square&logo=javascript&logoColor=white](https://img.shields.io/badge/JavaScript-C56F91?style=flat-square\&logo=javascript\&logoColor=white)" /> \</sub>
 
 </div>
 
 An interactive freshman survival guide designed to make navigating university life a little easier.
 
-| 🔎 Smart Discovery | 🧠 Stress Calculator | 💬 FAQ System |
-|:---:|:---:|:---:|
+|          🔎 Smart Discovery         |       🧠 Stress Calculator       |           💬 FAQ System          |
+| :---------------------------------: | :------------------------------: | :------------------------------: |
 | Search and filter university topics | Interactive student-focused tool | Expandable questions and answers |
 
 <div align="center">
@@ -162,19 +154,23 @@ An interactive freshman survival guide designed to make navigating university li
 
 Web Developer
 
-<sub>Website structure · Interface development · Interactive features · Implementation</sub>
+<sub>Website structure · Interface development · Interactive features · Implementation\</sub>
 
 <br/>
 
-<a href="https://github.com/Hijab-Fatima-26/CampusNav">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge&logo=github&logoColor=white" />
+<a href="[https://github.com/Hijab-Fatima-26/CampusNav](https://github.com/Hijab-Fatima-26/CampusNav)">
+<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge\&logo=github\&logoColor=white)" />
 </a>
 
-<br/><br/>
+<br/>\<br/>
 
-<i>More projects, experiments and ideas coming soon...</i>
+<i>More projects, experiments and ideas coming soon...\</i>
 
 </div>
+
+---
+
+
 
 ---
 ## 🌸 My GitHub Garden
