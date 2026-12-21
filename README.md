@@ -312,21 +312,25 @@ int main() {
 
 ---
 
-\<!-- CONTRIBUTION SNAKE -->
+<h2 align="center">🐍 My Contribution Garden</h2>
 
-\<h2 align="center">🐍 My Contribution Garden\</h2>
-
-\<p align="center">
-&#x20; \<i>Every little contribution adds up. 🌷\</i>
-\</p>
-
-\<div align="center">
-
-\<picture>   \<source     media="(prefers-color-scheme: dark)"     srcset="[https://raw.githubusercontent.com/Hijab-Fatima-26/Hijab-Fatima-26/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Hijab-Fatima-26/Hijab-Fatima-26/output/github-contribution-grid-snake-dark.svg)"   />   \<source     media="(prefers-color-scheme: light)"     srcset="[https://raw.githubusercontent.com/Hijab-Fatima-26/Hijab-Fatima-26/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Hijab-Fatima-26/Hijab-Fatima-26/output/github-contribution-grid-snake.svg)"   />   \<img     alt="GitHub contribution snake animation"     src="[https://raw.githubusercontent.com/Hijab-Fatima-26/Hijab-Fatima-26/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Hijab-Fatima-26/Hijab-Fatima-26/output/github-contribution-grid-snake.svg)"     width="100%"   /> \</picture>
-
-\</div>
-
----
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Hijab-Fatima-26/Hijab-Fatima-26/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Hijab-Fatima-26/Hijab-Fatima-26/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub contribution snake animation"
+      src="https://raw.githubusercontent.com/Hijab-Fatima-26/Hijab-Fatima-26/output/github-contribution-grid-snake.svg"
+      width="100%"
+    />
+  </picture>
+</p>
 
 ## 💌 Thanks for Visiting!
 
