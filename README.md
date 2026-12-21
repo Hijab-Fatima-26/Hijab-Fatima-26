@@ -1,10 +1,6 @@
 
 
-\<!-- ═══════════════════════════════════════════════════════ -->
-
-\<!--              HIJAB FATIMA | FLORAL README              -->
-
-\<!-- ═══════════════════════════════════════════════════════ -->
+\<!-- 🌸 HIJAB FATIMA | FLORAL GITHUB PROFILE 🌸 -->
 
 \<div align="center">
 
@@ -16,12 +12,12 @@
 
 \<br/>\<br/>
 
-\<img src="[https://img.shields.io/badge/%E2%9C%BF-GitHub%20Profile-D987A7?style=for-the-badge&labelColor=FCEBF1](https://img.shields.io/badge/%E2%9C%BF-GitHub%20Profile-D987A7?style=for-the-badge\&labelColor=FCEBF1)" />
-\<img src="[https://img.shields.io/badge/%E2%9C%BF-Explore%20Repositories-E9AFC3?style=for-the-badge&labelColor=FCEBF1](https://img.shields.io/badge/%E2%9C%BF-Explore%20Repositories-E9AFC3?style=for-the-badge\&labelColor=FCEBF1)" />
+\<img src="[https://img.shields.io/badge/✿-GitHub%20Profile-D987A7?style=for-the-badge&labelColor=FCEBF1](https://img.shields.io/badge/✿-GitHub%20Profile-D987A7?style=for-the-badge\&labelColor=FCEBF1)" />
+\<img src="[https://img.shields.io/badge/✿-Explore%20Repositories-E9AFC3?style=for-the-badge&labelColor=FCEBF1](https://img.shields.io/badge/✿-Explore%20Repositories-E9AFC3?style=for-the-badge\&labelColor=FCEBF1)" />
 
 \<br/>\<br/>
 
-\<sub>˚ ༘♡ ⋆｡˚ ❀  Welcome to my little corner of code  ❀ ˚｡⋆୨୧˚\</sub>
+\<sub>˚ ༘♡ ⋆｡˚ ❀ Welcome to my little corner of code ❀ ˚｡⋆୨୧˚\</sub>
 
 \</div>
 
@@ -30,9 +26,7 @@
 ## 🌷 About Me
 
 \<div align="center">
-
 \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0\:FCEBF1,100\:F2C6D5&height=2&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0\:FCEBF1,100\:F2C6D5\&height=2\&section=header)" />
-
 \</div>
 
 ```cpp
@@ -65,7 +59,7 @@ int main() {
 - 💻 Interested in software development and building practical projects.
 - 🧠 Enjoy experimenting with code, debugging and solving problems.
 - 🌐 Exploring web technologies and interactive applications.
-- 🔐 Currently exploring the world of cybersecurity.
+- 🔐 Currently exploring cybersecurity.
 - 🚀 Always looking for opportunities to learn, collaborate and create.
 
 > *Curiosity is my starting point. Building is how I learn.* ♡
@@ -92,193 +86,119 @@ int main() {
 
 \</div>
 
-\<div align="center">
-\<sub>˚ ༘♡ ⋆｡˚ ❀ ˚｡⋆\</sub>
-\</div>
-
 ---
 
-\<!-- ═══════════════════════════════════════════════════════ -->
-
-\<!--                    FEATURED PROJECTS                   -->
-
-\<!-- ═══════════════════════════════════════════════════════ -->
-
-\<h2 align="center">🌸 Projects I've Built 🌸\</h2>
-
-\<p align="center">
-&#x20; \<i>A little creativity, a lot of debugging, and plenty of coffee.\</i>
-\</p>
-
-\<br/>
-
-\<!-- PROJECT 1: DOOM -->
-
-\<h3 align="center">🎮 01 / PROJECT DOOM\</h3>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/Hijab-Fatima-26/Project-Doom](https://github.com/Hijab-Fatima-26/Project-Doom)">
-&#x20;   \<img width="90%" src="[https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26&repo=Project-Doom&theme=rose_pine&hide_border=true&border_radius=15](https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26\&repo=Project-Doom\&theme=rose_pine\&hide_border=true\&border_radius=15)" />
-&#x20; \</a>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/C++-D987A7?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-D987A7?style=flat-square\&logo=cplusplus\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/SFML-B96F91?style=flat-square&logo=sfml&logoColor=white](https://img.shields.io/badge/SFML-B96F91?style=flat-square\&logo=sfml\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Game%20Development-F2C6D5?style=flat-square&logo=gamedeveloper&logoColor=8C536C](https://img.shields.io/badge/Game%20Development-F2C6D5?style=flat-square\&logo=gamedeveloper\&logoColor=8C536C)" />
-\</p>
-
-\<p align="center">
-&#x20; A multi-level 2D action platformer developed in C++ using SFML.
-&#x20; Featuring animated characters, enemies, weapons, interactive environments
-&#x20; and custom gameplay mechanics.
-\</p>
-
-\<table align="center" width="90%">
-&#x20; \<tr>
-&#x20;   \<td align="center" width="33%">
-&#x20;     \<h3>⚔️\</h3>
-&#x20;     \<b>Combat System\</b>
-&#x20;     \<br/>
-&#x20;     \<sub>Weapons, projectiles and grenades\</sub>
-&#x20;   \</td>
-&#x20;   \<td align="center" width="33%">
-&#x20;     \<h3>👾\</h3>
-&#x20;     \<b>Enemy AI\</b>
-&#x20;     \<br/>
-&#x20;     \<sub>Different enemy behaviours\</sub>
-&#x20;   \</td>
-&#x20;   \<td align="center" width="33%">
-&#x20;     \<h3>🌍\</h3>
-&#x20;     \<b>Multiple Levels\</b>
-&#x20;     \<br/>
-&#x20;     \<sub>Distinct environments and gameplay\</sub>
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
-
-\<p align="center">
-&#x20; \<b>MY ROLE\</b>
-&#x20; \<br/>
-&#x20; Primary Developer & Technical Lead
-&#x20; \<br/>
-&#x20; \<sub>Project planning · Code integration · Debugging · Core implementation · Testing\</sub>
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/Hijab-Fatima-26/Project-Doom](https://github.com/Hijab-Fatima-26/Project-Doom)">
-&#x20;   \<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-D987A7?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-D987A7?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
-
-\<br/>
+## 🌸 Projects I've Built
 
 \<div align="center">
-\<sub>✿ ─────────────── ୨୧ ─────────────── ✿\</sub>
+\<i>A little creativity, a lot of debugging, and plenty of coffee.\</i>
+\</div>
+
+### 🎮 01 / PROJECT DOOM
+
+\<div align="center">
+
+\<a href="[https://github.com/Hijab-Fatima-26/Project-Doom](https://github.com/Hijab-Fatima-26/Project-Doom)">
+\<img width="90%" src="[https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26&repo=Project-Doom&theme=rose_pine&hide_border=true&border_radius=15](https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26\&repo=Project-Doom\&theme=rose_pine\&hide_border=true\&border_radius=15)" />
+\</a>
+
+\<img src="[https://img.shields.io/badge/C++-D987A7?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-D987A7?style=flat-square\&logo=cplusplus\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/SFML-B96F91?style=flat-square&logo=sfml&logoColor=white](https://img.shields.io/badge/SFML-B96F91?style=flat-square\&logo=sfml\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Game%20Development-F2C6D5?style=flat-square&logo=gamedeveloper&logoColor=8C536C](https://img.shields.io/badge/Game%20Development-F2C6D5?style=flat-square\&logo=gamedeveloper\&logoColor=8C536C)" />
+
+\</div>
+
+A multi-level 2D action platformer developed in C++ using SFML. Featuring animated characters, enemies, weapons, interactive environments and custom gameplay mechanics.
+
+|          ⚔️ Combat System         |        👾 Enemy AI        |         🌍 Multiple Levels         |
+| :-------------------------------: | :-----------------------: | :--------------------------------: |
+| Weapons, projectiles and grenades | Different enemy behaviors | Distinct environments and gameplay |
+
+\<div align="center">
+
+**MY ROLE**
+
+Primary Developer & Technical Lead
+
+\<sub>Project planning · Code integration · Debugging · Core implementation · Testing\</sub>
+
+\<a href="[https://github.com/Hijab-Fatima-26/Project-Doom](https://github.com/Hijab-Fatima-26/Project-Doom)"> \<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-D987A7?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-D987A7?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
 \</div>
 
 \<br/>
 
-\<!-- PROJECT 2: CAMPUSNAV -->
-
-\<h3 align="center">🧭 02 / CAMPUSNAV\</h3>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/Hijab-Fatima-26/CampusNav](https://github.com/Hijab-Fatima-26/CampusNav)">
-&#x20;   \<img width="90%" src="[https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26&repo=CampusNav&theme=rose_pine&hide_border=true&border_radius=15](https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26\&repo=CampusNav\&theme=rose_pine\&hide_border=true\&border_radius=15)" />
-&#x20; \</a>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/HTML-E58A9E?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML-E58A9E?style=flat-square\&logo=html5\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/CSS-C77D9B?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS-C77D9B?style=flat-square\&logo=css3\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-D987A7?style=flat-square&logo=javascript&logoColor=white](https://img.shields.io/badge/JavaScript-D987A7?style=flat-square\&logo=javascript\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Web%20Development-F2C6D5?style=flat-square&logo=googlechrome&logoColor=8C536C](https://img.shields.io/badge/Web%20Development-F2C6D5?style=flat-square\&logo=googlechrome\&logoColor=8C536C)" />
-\</p>
-
-\<p align="center">
-&#x20; An interactive freshman survival guide designed to make navigating
-&#x20; university life a little easier.
-\</p>
-
-\<table align="center" width="90%">
-&#x20; \<tr>
-&#x20;   \<td align="center" width="33%">
-&#x20;     \<h3>🔎\</h3>
-&#x20;     \<b>Smart Discovery\</b>
-&#x20;     \<br/>
-&#x20;     \<sub>Search and filter university topics\</sub>
-&#x20;   \</td>
-&#x20;   \<td align="center" width="33%">
-&#x20;     \<h3>🧠\</h3>
-&#x20;     \<b>Stress Calculator\</b>
-&#x20;     \<br/>
-&#x20;     \<sub>Interactive student-focused tool\</sub>
-&#x20;   \</td>
-&#x20;   \<td align="center" width="33%">
-&#x20;     \<h3>💬\</h3>
-&#x20;     \<b>FAQ System\</b>
-&#x20;     \<br/>
-&#x20;     \<sub>Expandable questions and answers\</sub>
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
-
-\<p align="center">
-&#x20; \<b>MY ROLE\</b>
-&#x20; \<br/>
-&#x20; Web Developer
-&#x20; \<br/>
-&#x20; \<sub>Website structure · Interface development · Interactive features · Implementation\</sub>
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/Hijab-Fatima-26/CampusNav](https://github.com/Hijab-Fatima-26/CampusNav)">
-&#x20;   \<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-D987A7?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-D987A7?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
-
-\<br/>
+### 🧭 02 / CAMPUSNAV
 
 \<div align="center">
-\<sub>✿ ─────────────── ୨୧ ─────────────── ✿\</sub>
+
+\<a href="[https://github.com/Hijab-Fatima-26/CampusNav](https://github.com/Hijab-Fatima-26/CampusNav)">
+\<img width="90%" src="[https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26&repo=CampusNav&theme=rose_pine&hide_border=true&border_radius=15](https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26\&repo=CampusNav\&theme=rose_pine\&hide_border=true\&border_radius=15)" />
+\</a>
+
+\<img src="[https://img.shields.io/badge/HTML-E58A9E?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML-E58A9E?style=flat-square\&logo=html5\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/CSS-C77D9B?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS-C77D9B?style=flat-square\&logo=css3\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/JavaScript-D987A7?style=flat-square&logo=javascript&logoColor=white](https://img.shields.io/badge/JavaScript-D987A7?style=flat-square\&logo=javascript\&logoColor=white)" />
+
+\</div>
+
+An interactive freshman survival guide designed to make navigating university life a little easier.
+
+|          🔎 Smart Discovery         |       🧠 Stress Calculator       |           💬 FAQ System          |
+| :---------------------------------: | :------------------------------: | :------------------------------: |
+| Search and filter university topics | Interactive student-focused tool | Expandable questions and answers |
+
+\<div align="center">
+
+**MY ROLE**
+
+Web Developer
+
+\<sub>Website structure · Interface development · Interactive features · Implementation\</sub>
+
+\<a href="[https://github.com/Hijab-Fatima-26/CampusNav](https://github.com/Hijab-Fatima-26/CampusNav)">
+\<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-D987A7?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-D987A7?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+
 \</div>
 
 \<br/>
 
-\<!-- PROJECT 3: CPP NOTES -->
-
-\<h3 align="center">📚 03 / C++ NOTES\</h3>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/Hijab-Fatima-26/Cpp-Notes](https://github.com/Hijab-Fatima-26/Cpp-Notes)">
-&#x20;   \<img width="90%" src="[https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26&repo=Cpp-Notes&theme=rose_pine&hide_border=true&border_radius=15](https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26\&repo=Cpp-Notes\&theme=rose_pine\&hide_border=true\&border_radius=15)" />
-&#x20; \</a>
-\</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/C++-D987A7?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-D987A7?style=flat-square\&logo=cplusplus\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Learning%20In%20Progress-F2C6D5?style=flat-square&labelColor=B96F91&color=F2C6D5](https://img.shields.io/badge/Learning%20In%20Progress-F2C6D5?style=flat-square\&labelColor=B96F91\&color=F2C6D5)" /> \</p>
-
-\<p align="center">   A growing collection of C++ notes, exercises and experiments   documenting my journey through programming fundamentals. \</p>
-
-\<p align="center">   \<a href="[https://github.com/Hijab-Fatima-26/Cpp-Notes](https://github.com/Hijab-Fatima-26/Cpp-Notes)">     \<img src="[https://img.shields.io/badge/EXPLORE%20REPOSITORY-D987A7?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20REPOSITORY-D987A7?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
-
-\<br/>
-
-\<p align="center">
-&#x20; \<i>More projects, experiments and ideas coming soon...\</i>
-\</p>
+### 📚 03 / C++ NOTES
 
 \<div align="center">
-\<sub>🌸 ─────────────── ୨୧ ─────────────── 🌸\</sub>
+
+\<a href="[https://github.com/Hijab-Fatima-26/Cpp-Notes](https://github.com/Hijab-Fatima-26/Cpp-Notes)">
+\<img width="90%" src="[https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26&repo=Cpp-Notes&theme=rose_pine&hide_border=true&border_radius=15](https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26\&repo=Cpp-Notes\&theme=rose_pine\&hide_border=true\&border_radius=15)" />
+\</a>
+
+\<img src="[https://img.shields.io/badge/C++-D987A7?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-D987A7?style=flat-square\&logo=cplusplus\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Learning%20In%20Progress-F2C6D5?style=flat-square&labelColor=B96F91&color=F2C6D5](https://img.shields.io/badge/Learning%20In%20Progress-F2C6D5?style=flat-square\&labelColor=B96F91\&color=F2C6D5)" />
+
+\</div>
+
+A growing collection of C++ notes, exercises and experiments documenting my journey through programming fundamentals.
+
+\<div align="center">
+
+\<a href="[https://github.com/Hijab-Fatima-26/Cpp-Notes](https://github.com/Hijab-Fatima-26/Cpp-Notes)">
+\<img src="[https://img.shields.io/badge/EXPLORE%20REPOSITORY-D987A7?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20REPOSITORY-D987A7?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+
+\<br/>\<br/>
+\<i>More projects, experiments and ideas coming soon...\</i>
+
 \</div>
 
 ---
 
 ## 🌸 My GitHub Garden
 
-\<p align="center">   \<i>Every commit is a little seed of progress. 🌱\</i> \</p>
-
 \<div align="center">
+
+\<i>Every commit is a little seed of progress. 🌱\</i>
+
+\<br/>\<br/>
 
 \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Hijab-Fatima-26&show_icons=true&theme=rose_pine&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Hijab-Fatima-26\&show_icons=true\&theme=rose_pine\&hide_border=true\&rank_icon=github\&include_all_commits=true)" />
 
@@ -312,25 +232,23 @@ int main() {
 
 ---
 
-<h2 align="center">🐍 My Contribution Garden</h2>
+## 🐍 My Contribution Garden
 
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Hijab-Fatima-26/Hijab-Fatima-26/output/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/Hijab-Fatima-26/Hijab-Fatima-26/output/github-contribution-grid-snake.svg"
-    />
-    <img
-      alt="GitHub contribution snake animation"
-      src="https://raw.githubusercontent.com/Hijab-Fatima-26/Hijab-Fatima-26/output/github-contribution-grid-snake.svg"
-      width="100%"
-    />
-  </picture>
-</p>
+\<div align="center">
+
+\<i>Every little contribution adds up. 🌷\</i>
+
+\<br/>\<br/>
+
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/Hijab-Fatima-26/Hijab-Fatima-26/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Hijab-Fatima-26/Hijab-Fatima-26/output/github-contribution-grid-snake-dark.svg)" />
+&#x20; \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/Hijab-Fatima-26/Hijab-Fatima-26/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Hijab-Fatima-26/Hijab-Fatima-26/output/github-contribution-grid-snake.svg)" />
+&#x20; \<img alt="GitHub contribution snake animation" src="[https://raw.githubusercontent.com/Hijab-Fatima-26/Hijab-Fatima-26/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Hijab-Fatima-26/Hijab-Fatima-26/output/github-contribution-grid-snake.svg)" width="100%" />
+\</picture>
+
+\</div>
+
+---
 
 ## 💌 Thanks for Visiting!
 
@@ -344,7 +262,7 @@ int main() {
 
 \<br/>\<br/>
 
-✿   🌸   ✿   🌷   ✿   🌸   ✿
+✿　🌸　✿　🌷　✿　🌸　✿
 
 \<br/>\<br/>
 
@@ -356,7 +274,7 @@ int main() {
 
 \<br/>\<br/>
 
-\<sub>˚ ༘♡ ⋆｡˚ ❀  Keep growing, keep creating  ❀ ˚｡⋆୨୧˚\</sub>
+\<sub>˚ ༘♡ ⋆｡˚ ❀ Keep growing, keep creating ❀ ˚｡⋆୨୧˚\</sub>
 
 \</div>
 
