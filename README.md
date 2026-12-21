@@ -90,21 +90,25 @@ int main() {
 <i>A little creativity, a lot of debugging, and plenty of coffee.</i>
 </div>
 
+<br/>
+
 ### 🎮 01 / PROJECT DOOM
 
 <div align="center">
 
 <a href="https://github.com/Hijab-Fatima-26/Project-Doom">
-<img width="90%" src="https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26&repo=Project-Doom&theme=rose_pine&hide_border=true&border_radius=15" />
+<img width="90%" src="https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26&repo=Project-Doom&bg_color=ffffff&title_color=C56F91&text_color=777777&icon_color=D987A7&border_color=EBC5D5&border_radius=12&hide_border=false" />
 </a>
 
-<img src="https://img.shields.io/badge/C++-D987A7?style=flat-square&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/SFML-B96F91?style=flat-square&logo=sfml&logoColor=white" />
-<img src="https://img.shields.io/badge/Game%20Development-F2C6D5?style=flat-square&logo=gamedeveloper&logoColor=8C536C" />
+<br/>
+
+<img src="https://img.shields.io/badge/C%2B%2B-C56F91?style=flat-square&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/SFML-C56F91?style=flat-square&logo=sfml&logoColor=white" />
+<img src="https://img.shields.io/badge/Game%20Development-C56F91?style=flat-square&logo=gamedeveloper&logoColor=white" />
 
 </div>
 
-A multi-level 2D action platformer developed in C++ using SFML. Featuring animated characters, enemies, weapons, interactive environments and custom gameplay mechanics.
+A multi-level 2D action platformer developed in C++ using SFML, featuring animated characters, enemies, weapons, interactive environments and custom gameplay mechanics.
 
 | ⚔️ Combat System | 👾 Enemy AI | 🌍 Multiple Levels |
 |:---:|:---:|:---:|
@@ -118,12 +122,16 @@ Primary Developer & Technical Lead
 
 <sub>Project planning · Code integration · Debugging · Core implementation · Testing</sub>
 
+<br/>
+
 <a href="https://github.com/Hijab-Fatima-26/Project-Doom">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-D987A7?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
 
+<br/>
+<hr style="border: 1px solid #EBC5D5;"/>
 <br/>
 
 ### 🧭 02 / CAMPUSNAV
@@ -131,12 +139,14 @@ Primary Developer & Technical Lead
 <div align="center">
 
 <a href="https://github.com/Hijab-Fatima-26/CampusNav">
-<img width="90%" src="https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26&repo=CampusNav&theme=rose_pine&hide_border=true&border_radius=15" />
+<img width="90%" src="https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26&repo=CampusNav&bg_color=ffffff&title_color=C56F91&text_color=777777&icon_color=D987A7&border_color=EBC5D5&border_radius=12&hide_border=false" />
 </a>
 
-<img src="https://img.shields.io/badge/HTML-E58A9E?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS-C77D9B?style=flat-square&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-D987A7?style=flat-square&logo=javascript&logoColor=white" />
+<br/>
+
+<img src="https://img.shields.io/badge/HTML-C56F91?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS-C56F91?style=flat-square&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-C56F91?style=flat-square&logo=javascript&logoColor=white" />
 
 </div>
 
@@ -154,42 +164,19 @@ Web Developer
 
 <sub>Website structure · Interface development · Interactive features · Implementation</sub>
 
-<a href="https://github.com/Hijab-Fatima-26/CampusNav">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-D987A7?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
 <br/>
 
-### 📚 03 / C++ NOTES
-
-<div align="center">
-
-<a href="https://github.com/Hijab-Fatima-26/Cpp-Notes">
-<img width="90%" src="https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26&repo=Cpp-Notes&theme=rose_pine&hide_border=true&border_radius=15" />
-</a>
-
-<img src="https://img.shields.io/badge/C++-D987A7?style=flat-square&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/Learning%20In%20Progress-F2C6D5?style=flat-square&labelColor=B96F91&color=F2C6D5" />
-
-</div>
-
-A growing collection of C++ notes, exercises and experiments documenting my journey through programming fundamentals.
-
-<div align="center">
-
-<a href="https://github.com/Hijab-Fatima-26/Cpp-Notes">
-<img src="https://img.shields.io/badge/EXPLORE%20REPOSITORY-D987A7?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/Hijab-Fatima-26/CampusNav">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
+
 <i>More projects, experiments and ideas coming soon...</i>
 
 </div>
 
 ---
-
 ## 🌸 My GitHub Garden
 
 <div align="center">
