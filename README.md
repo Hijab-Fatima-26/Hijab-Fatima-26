@@ -70,7 +70,7 @@ int main() {
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=cpp,c,html,css,js&theme=light" />
+<img src="https://skillicons.dev/icons?i=cpp,html,css,js&theme=light" />
 
 ### Development Tools
 
