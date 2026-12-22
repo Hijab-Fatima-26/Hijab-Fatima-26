@@ -70,7 +70,7 @@ int main() {
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=cpp,html,css,js&theme=light" />
+<img src="https://skillicons.dev/icons?i=cpp,html,css,js,python&theme=light" />
 
 ### Development Tools
 
@@ -78,7 +78,7 @@ int main() {
 
 ### Libraries & Technologies
 
-<img src="https://skillicons.dev/icons?i=sfml&theme=light" />
+<i>SFML</i>
 
 </div>
 
