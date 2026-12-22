@@ -29,13 +29,13 @@
 
 ```cpp
 #include <iostream>
+#include <string>
 using namespace std;
 
 int main() {
     string name = "Hijab Fatima";
     string role = "Computer Science Student";
     string university = "FAST-NUCES, Islamabad";
-
     string interests[] = {
         "Software Development",
         "C++ Programming",
@@ -43,10 +43,10 @@ int main() {
         "Cybersecurity",
         "Problem Solving"
     };
-
     string mindset = "Learn. Build. Break. Debug. Repeat.";
 
-    cout << "Hello, World! I'm " << name << endl;
+    cout << "Hello, World! I'm " << name;
+
     return 0;
 }
 ```
