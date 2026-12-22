@@ -15,7 +15,7 @@
 
 <br/><br/>
 
-<sub>˚ ༘♡ ⋆｡˚ ❀ Welcome to my little corner of code ❀ ˚｡⋆୨୧˚</sub>
+<sub>｡˚ ❀ Welcome to my little corner of code ❀ ˚｡</sub>
 
 </div>
 
@@ -58,7 +58,7 @@ int main() {
 - 🔐 Currently exploring cybersecurity.
 - 🚀 Always looking for opportunities to learn, collaborate and create.
 
-> *Curiosity is my starting point. Building is how I learn.* ♡
+> *Curiosity is my starting point. Building is how I learn.* 
 
 <div align="center">
 <sub>✿ ─────────────── ୨୧ ─────────────── ✿</sub>
@@ -244,11 +244,10 @@ Web Developer
 
 <br/><br/>
 
-<sub>May your days be productive and your code bug-free. 🌷</sub>
+<sub>May your days be productive and your code bug-free.</sub>
 
-<br/><br/>
 
-✿　🌸　✿　🌷　✿　🌸　✿
+✿　🌸　✿　🌸　✿　🌸　✿
 
 <br/><br/>
 
