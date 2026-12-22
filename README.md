@@ -15,7 +15,7 @@
 
 <br/><br/>
 
-<sub>｡˚ ❀ Welcome to my little corner of code ❀ ˚｡</sub>
+<sub>｡˚ ❀ Welcome to my little code corner ❀ ˚｡</sub>
 
 </div>
 
@@ -208,11 +208,11 @@ Web Developer
 
 | Area | Focus |
 |:---:|:---|
+| 🧠 Computer Science | Strengthening core concepts |
 | 💻 C++ | Programming fundamentals and problem solving |
 | 🌐 Web Development | Building interactive applications |
-| 🔐 Cybersecurity | Linux, networking and security fundamentals |
-| 🧠 Computer Science | Strengthening core concepts |
 | 🚀 Projects | Turning ideas into functional software |
+| 🔐 Cybersecurity | Linux, networking and security fundamentals |
 
 </div>
 
