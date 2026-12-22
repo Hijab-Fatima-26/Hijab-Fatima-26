@@ -249,13 +249,11 @@ Web Developer
 
 ✿　🌸　✿　🌸　✿　🌸　✿
 
-<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=Hijab-Fatima-26&style=for-the-badge&color=D987A7&label=LOVELY+VISITORS" />
 
 <sub>Made with ♡, curiosity and lots of debugging.</sub>
 
-<sub>˚♡˚ ❀ ❀ ❀ ˚♡˚</sub>
 
 </div>
 
