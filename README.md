@@ -88,10 +88,10 @@ int main() {
 </div>
 
 ---
-## Projects I've Built
+##  Projects I've Built
 
 <div align="center">
-<i>Turning ideas into functional software, one project at a time.\</i>
+  <i>Turning ideas into functional software, one project at a time.</i>
 </div>
 
 <br/>
@@ -102,21 +102,22 @@ int main() {
 
 A multi-level 2D action platformer developed in C++ using SFML, featuring a playable character, enemies, weapons, interactive environments and custom gameplay mechanics.
 
-**Technologies:** `C++` `SFML` `Game Development`
+**Technologies:** `C++` `SFML` 
 
 **Key Features**
-
 - ⚔️ **Combat System:** Weapons, projectiles and grenades.
 - 👾 **Enemy AI:** Multiple enemy types with different behaviours.
 - 🌍 **Multiple Levels:** Distinct environments and gameplay.
 
 **My Role:** Developer & Technical Lead
 
-<sub>Project planning · Code integration · Debugging · Core implementation · Testing\</sub>
+<sub>Project planning · Code integration · Debugging · Core implementation · Testing</sub>
 
 <div align="center">
 
-<a href="[https://github.com/Hijab-Fatima-26/Project-Doom](https://github.com/Hijab-Fatima-26/Project-Doom)"> \<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<a href="https://github.com/Hijab-Fatima-26/Project-Doom">
+  <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
@@ -131,19 +132,18 @@ An interactive freshman survival guide designed to make navigating university li
 **Technologies:** `HTML` `CSS` `JavaScript`
 
 **Key Features**
-
 - 🔎 **Smart Discovery:** Search and filter university topics.
 - 🧠 **Stress Calculator:** An interactive student-focused tool.
 - 💬 **FAQ System:** Expandable questions and answers.
 
 **My Role:** Web Developer
 
-<sub>Website structure · Interface development · Interactive features · Implementation\</sub>
+<sub>Website structure · Interface development · Interactive features · Implementation</sub>
 
 <div align="center">
 
-<a href="[https://github.com/Hijab-Fatima-26/CampusNav](https://github.com/Hijab-Fatima-26/CampusNav)">
-<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge\&logo=github\&logoColor=white)" />
+<a href="https://github.com/Hijab-Fatima-26/CampusNav">
+  <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
@@ -153,7 +153,6 @@ An interactive freshman survival guide designed to make navigating university li
 </div>
 
 ---
-
 
 
 ---
