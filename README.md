@@ -90,100 +90,74 @@ int main() {
 ---
 ## Projects I've Built
 
-<div align="center">
-<a>A little creativity, a lot of debugging, and plenty of coffee.</a>
-</div>
+\<div align="center">
+\<i>Turning ideas into functional software, one project at a time.\</i>
+\</div>
 
-<br/>
-
-### 🎮 1. VICE PROJECT DOOM
-
-<div align="center">
-
-<a href="https://github.com/Hijab-Fatima-26/Project-Doom">
-<img width="65%" src="https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26&repo=Project-Doom&bg_color=ffffff&title_color=C56F91&text_color=888888&icon_color=D987A7&border_color=EBC5D5&border_radius=10&hide_border=false&show_owner=false" />
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/C%2B%2B-C56F91?style=flat-square&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/SFML-C56F91?style=flat-square&logo=sfml&logoColor=white" />
-<img src="https://img.shields.io/badge/Game%20Development-C56F91?style=flat-square" />
-
-</div>
-
-A multi-level 2D action platformer developed in C++ using SFML, featuring  a playable character, enemies, weapons, interactive environments and custom gameplay mechanics.
-
-| ⚔️ Combat System | 👾 Enemy AI | 🌍 Multiple Levels |
-|:---:|:---:|:---:|
-| Weapons, projectiles and grenades | Different enemy behaviors | Distinct environments and gameplay |
-
-<div align="center">
-
-**MY ROLE**
-
- Developer & Technical Lead
-
-<sub>Project planning · Code integration · Debugging · Core implementation · Testing</sub>
-
-<br/>
-
-<a href="https://github.com/Hijab-Fatima-26/Project-Doom">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
-<br/>
+\<br/>
 
 ---
 
-### 🧭 2. CAMPUSNAV
+### 🎮 01. VICE PROJECT DOOM
 
-<div align="center">
+A multi-level 2D action platformer developed in C++ using SFML, featuring a playable character, enemies, weapons, interactive environments and custom gameplay mechanics.
 
-<a href="https://github.com/Hijab-Fatima-26/CampusNav">
-<img width="65%" src="https://github-readme-stats.vercel.app/api/pin/?username=Hijab-Fatima-26&repo=CampusNav&bg_color=ffffff&title_color=C56F91&text_color=888888&icon_color=D987A7&border_color=EBC5D5&border_radius=10&hide_border=false&show_owner=false" />
-</a>
+**Technologies:** `C++` `SFML` `Game Development`
 
-<br/>
+**Key Features**
 
-<img src="https://img.shields.io/badge/HTML-C56F91?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS-C56F91?style=flat-square&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-C56F91?style=flat-square&logo=javascript&logoColor=white" />
+- ⚔️ **Combat System:** Weapons, projectiles and grenades.
+- 👾 **Enemy AI:** Multiple enemy types with different behaviours.
+- 🌍 **Multiple Levels:** Distinct environments and gameplay.
 
-</div>
+**My Role:** Developer & Technical Lead
+
+\<sub>Project planning · Code integration · Debugging · Core implementation · Testing\</sub>
+
+\<div align="center">
+
+\<a href="[https://github.com/Hijab-Fatima-26/Project-Doom](https://github.com/Hijab-Fatima-26/Project-Doom)"> \<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\</div>
+
+\<br/>
+
+---
+
+### 🧭 02. CAMPUSNAV
 
 An interactive freshman survival guide designed to make navigating university life a little easier.
 
-| 🔎 Smart Discovery | 🧠 Stress Calculator | 💬 FAQ System |
-|:---:|:---:|:---:|
-| Search and filter university topics | Interactive student-focused tool | Expandable questions and answers |
+**Technologies:** `HTML` `CSS` `JavaScript`
 
-<div align="center">
+**Key Features**
 
-**MY ROLE**
+- 🔎 **Smart Discovery:** Search and filter university topics.
+- 🧠 **Stress Calculator:** An interactive student-focused tool.
+- 💬 **FAQ System:** Expandable questions and answers.
 
-Web Developer
+**My Role:** Web Developer
 
-<sub>Website structure · Interface development · Interactive features · Implementation</sub>
+\<sub>Website structure · Interface development · Interactive features · Implementation\</sub>
 
-<br/>
+\<div align="center">
 
-<a href="https://github.com/Hijab-Fatima-26/CampusNav">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+\<a href="[https://github.com/Hijab-Fatima-26/CampusNav](https://github.com/Hijab-Fatima-26/CampusNav)">
+\<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
 
-<br/><br/>
+\<br/>\<br/>
 
-<a>More projects, experiments and ideas coming soon...🌸</a>
+\<i>More projects, experiments and ideas coming soon... 🌸\</i>
 
-</div>
-
----
+\</div>
 
 ---
-## 🌸 My GitHub Garden
+
+
+
+---
+## My GitHub Garden
 
 <div align="center">
 
@@ -207,7 +181,7 @@ Web Developer
 
 ---
 
-## 🦢 Currently Exploring
+##  Currently Exploring
 
 <div align="center">
 
