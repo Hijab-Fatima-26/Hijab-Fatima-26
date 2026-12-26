@@ -160,8 +160,6 @@ More projects, experiments and ideas coming soon... 🌸
 
 <div align="center">
 
-<i>Every commit is a little seed of progress. 🌱</i>
-
 <br/><br/>
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=Hijab-Fatima-26&show_icons=true&theme=rose_pine&hide_border=true&rank_icon=github&include_all_commits=true" />
@@ -212,7 +210,7 @@ More projects, experiments and ideas coming soon... 🌸
 
 ---
 
-##  ✿ Thanks for Visiting!
+##  ✿ Thanks for Visiting! ✿
 
 <div align="center">
 
