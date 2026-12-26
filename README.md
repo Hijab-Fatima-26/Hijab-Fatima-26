@@ -90,11 +90,11 @@ int main() {
 ---
 ## Projects I've Built
 
-\<div align="center">
-\<i>Turning ideas into functional software, one project at a time.\</i>
-\</div>
+<div align="center">
+<i>Turning ideas into functional software, one project at a time.\</i>
+</div>
 
-\<br/>
+<br/>
 
 ---
 
@@ -112,15 +112,15 @@ A multi-level 2D action platformer developed in C++ using SFML, featuring a play
 
 **My Role:** Developer & Technical Lead
 
-\<sub>Project planning · Code integration · Debugging · Core implementation · Testing\</sub>
+<sub>Project planning · Code integration · Debugging · Core implementation · Testing\</sub>
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Hijab-Fatima-26/Project-Doom](https://github.com/Hijab-Fatima-26/Project-Doom)"> \<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<a href="[https://github.com/Hijab-Fatima-26/Project-Doom](https://github.com/Hijab-Fatima-26/Project-Doom)"> \<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-\</div>
+</div>
 
-\<br/>
+<br/>
 
 ---
 
@@ -138,19 +138,19 @@ An interactive freshman survival guide designed to make navigating university li
 
 **My Role:** Web Developer
 
-\<sub>Website structure · Interface development · Interactive features · Implementation\</sub>
+<sub>Website structure · Interface development · Interactive features · Implementation\</sub>
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Hijab-Fatima-26/CampusNav](https://github.com/Hijab-Fatima-26/CampusNav)">
-\<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+<a href="[https://github.com/Hijab-Fatima-26/CampusNav](https://github.com/Hijab-Fatima-26/CampusNav)">
+<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-C56F91?style=for-the-badge\&logo=github\&logoColor=white)" />
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<i>More projects, experiments and ideas coming soon... 🌸\</i>
+<i>More projects, experiments and ideas coming soon... 🌸</i>
 
-\</div>
+</div>
 
 ---
 
