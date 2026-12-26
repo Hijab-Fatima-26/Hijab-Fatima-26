@@ -6,12 +6,19 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=20&duration=4000&pause=1000&color=C77D9B&center=true&vCenter=true&width=650&lines=Computer+Science+Student+%F0%9F%8C%B7;C%2B%2B+%26+Problem+Solving;Growing+One+Project+At+A+Time+%E2%9C%BF" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=20&duration=4000&pause=1000&color=C77D9B&center=true&vCenter=true&width=650&lines=%E2%9C%BF+Computer+Science+Student+%E2%9C%BF;C%2B%2B+%26+Problem+Solving+%E2%9C%BF;Growing+One+Project+At+A+Time+%E2%9C%BF" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/%E2%9C%BF-GitHub%20Profile-D987A7?style=for-the-badge&labelColor=FCEBF1" />
-<img src="https://img.shields.io/badge/%E2%9C%BF-Explore%20Repositories-E9AFC3?style=for-the-badge&labelColor=FCEBF1" />
+
+<a href="https://github.com/Hijab-Fatima-26">
+    <img src="https://img.shields.io/badge/%E2%9C%BF-GitHub%20Profile-D987A7?style=for-the-badge&labelColor=FCEBF1"/>
+</a>
+
+<a href="https://github.com/Hijab-Fatima-26?tab=repositories">
+    <img src="https://img.shields.io/badge/%E2%9C%BF-Explore%20Repositories-E9AFC3?style=for-the-badge&labelColor=FCEBF1"/>
+</a>
+
 
 <br/><br/>
 
