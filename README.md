@@ -18,11 +18,7 @@
 <a href="https://github.com/Hijab-Fatima-26?tab=repositories">
     <img src="https://img.shields.io/badge/%E2%9C%BF-Explore%20Repositories-E9AFC3?style=for-the-badge&labelColor=FCEBF1"/>
 </a>
-
-
-<br/><br/>
-
-<sub>｡˚ ❀ Welcome to my little code corner ❀ ˚｡</sub>
+<sub> ❀ Welcome to my little code corner ❀ </sub>
 
 </div>
 
