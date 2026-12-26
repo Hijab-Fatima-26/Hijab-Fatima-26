@@ -63,7 +63,6 @@ int main() {
 - 🔐 Interested in exploring cybersecurity.
 - 🚀 Always looking for opportunities to learn, collaborate and create.
 
-> *Curiosity is my starting point. Building is how I learn.* 
 
 <div align="center">
 <sub></sub>
@@ -91,7 +90,7 @@ int main() {
 ##  ✿ Projects I've Built ✿
 
 <div align="center">
-  <i>Turning ideas into functional software, one project at a time.</i>
+  Turning ideas into functional software, one project at a time
 </div>
 
 <br/>
@@ -152,7 +151,6 @@ More projects, experiments and ideas coming soon... 🌸
 
 </div>
 
----
 
 
 ---
