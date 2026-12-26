@@ -18,6 +18,8 @@
 <a href="https://github.com/Hijab-Fatima-26?tab=repositories">
     <img src="https://img.shields.io/badge/%E2%9C%BF-Explore%20Repositories-E9AFC3?style=for-the-badge&labelColor=FCEBF1"/>
 </a>
+
+<br></br>
 <sub> ❀ Welcome to my little code corner ❀ </sub>
 
 </div>
@@ -58,16 +60,16 @@ int main() {
 - 💻 Interested in software development and building practical projects.
 - 🧠 Enjoy experimenting with code, debugging and solving problems.
 - 🌐 Exploring web technologies and interactive applications.
-- 🔐 Currently exploring cybersecurity.
+- 🔐 Interested in exploring cybersecurity.
 - 🚀 Always looking for opportunities to learn, collaborate and create.
 
 > *Curiosity is my starting point. Building is how I learn.* 
 
 <div align="center">
-<sub>✿ ─────────────── ୨୧ ─────────────── ✿</sub>
+<sub></sub>
 </div>
 
-## ✿ Tech Stack & Tools
+## Tech Stack & Tools
 
 <div align="center">
 
@@ -86,15 +88,15 @@ int main() {
 </div>
 
 ---
-## 🌸 Projects I've Built
+## Projects I've Built
 
 <div align="center">
-<i>A little creativity, a lot of debugging, and plenty of coffee.</i>
+<a>A little creativity, a lot of debugging, and plenty of coffee.</a>
 </div>
 
 <br/>
 
-### 🎮 01 / PROJECT DOOM
+### 🎮 1. VICE PROJECT DOOM
 
 <div align="center">
 
@@ -110,7 +112,7 @@ int main() {
 
 </div>
 
-A multi-level 2D action platformer developed in C++ using SFML, featuring animated characters, enemies, weapons, interactive environments and custom gameplay mechanics.
+A multi-level 2D action platformer developed in C++ using SFML, featuring  a playable character, enemies, weapons, interactive environments and custom gameplay mechanics.
 
 | ⚔️ Combat System | 👾 Enemy AI | 🌍 Multiple Levels |
 |:---:|:---:|:---:|
@@ -120,7 +122,7 @@ A multi-level 2D action platformer developed in C++ using SFML, featuring animat
 
 **MY ROLE**
 
-Primary Developer & Technical Lead
+ Developer & Technical Lead
 
 <sub>Project planning · Code integration · Debugging · Core implementation · Testing</sub>
 
@@ -136,7 +138,7 @@ Primary Developer & Technical Lead
 
 ---
 
-### 🧭 02 / CAMPUSNAV
+### 🧭 2. CAMPUSNAV
 
 <div align="center">
 
@@ -174,7 +176,7 @@ Web Developer
 
 <br/><br/>
 
-<i>More projects, experiments and ideas coming soon...</i>
+<a>More projects, experiments and ideas coming soon...🌸</a>
 
 </div>
 
