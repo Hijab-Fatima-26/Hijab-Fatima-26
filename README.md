@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=20&duration=3000&pause=1000&color=C77D9B&center=true&vCenter=true&width=650&lines=Computer+Science+Student+%F0%9F%8C%B7;C%2B%2B+%26+Problem+Solving;Exploring+Web+Development;Learning+Cybersecurity+%F0%9F%94%90;Growing+One+Project+At+A+Time+%E2%9C%BF" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=20&duration=4000&pause=1000&color=C77D9B&center=true&vCenter=true&width=650&lines=Computer+Science+Student+%F0%9F%8C%B7;C%2B%2B+%26+Problem+Solving;Growing+One+Project+At+A+Time+%E2%9C%BF" />
 
 <br/><br/>
 
