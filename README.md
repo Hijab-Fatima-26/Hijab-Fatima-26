@@ -194,7 +194,7 @@ More projects, experiments and ideas coming soon... 🌸
 
 <div align="center">
 
-<i>Every little contribution adds up. 🌷</i>
+Every little contribution adds up!
 
 <br/><br/>
 
@@ -216,7 +216,6 @@ More projects, experiments and ideas coming soon... 🌸
 <br/><br/>
 
 <sub>May your days be productive and your code bug-free.</sub>
-
 
 ✿　🌸　✿　🌸　✿　🌸　✿
 
