@@ -26,7 +26,7 @@
 
 ---
 
-## 🌷 About Me
+## ✿ About Me ✿
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FCEBF1,100:F2C6D5&height=2&section=header" />
@@ -69,7 +69,7 @@ int main() {
 <sub></sub>
 </div>
 
-## Tech Stack & Tools
+## ✿ Tech Stack & Tools ✿
 
 <div align="center">
 
@@ -88,7 +88,7 @@ int main() {
 </div>
 
 ---
-##  Projects I've Built
+##  ✿ Projects I've Built ✿
 
 <div align="center">
   <i>Turning ideas into functional software, one project at a time.</i>
@@ -111,7 +111,7 @@ A multi-level 2D action platformer developed in C++ using SFML, featuring a play
 
 **My Role:** Developer & Technical Lead
 
-<sub>Project planning · Code integration · Debugging · Core implementation · Testing</sub>
+Project planning · Code integration · Debugging · Core implementation · Testing
 
 <div align="center">
 
@@ -138,7 +138,7 @@ An interactive freshman survival guide designed to make navigating university li
 
 **My Role:** Web Developer
 
-<sub>Website structure · Interface development · Interactive features · Implementation</sub>
+Website structure · Interface development · Interactive features · Implementation
 
 <div align="center">
 
@@ -148,7 +148,7 @@ An interactive freshman survival guide designed to make navigating university li
 
 <br/><br/>
 
-<i>More projects, experiments and ideas coming soon... 🌸</i>
+More projects, experiments and ideas coming soon... 🌸
 
 </div>
 
@@ -156,7 +156,7 @@ An interactive freshman survival guide designed to make navigating university li
 
 
 ---
-## My GitHub Garden
+## ✿ My GitHub Garden ✿
 
 <div align="center">
 
@@ -174,29 +174,27 @@ An interactive freshman survival guide designed to make navigating university li
 
 <br/><br/>
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hijab-Fatima-26&bg_color=fff5f7&color=c77d9b&line=d987a7&point=b96f91&area=true&hide_border=true&custom_title=Growing%20Through%20Every%20Commit" />
-
 </div>
 
 ---
 
-##  Currently Exploring
+## ✿ Currently Exploring ✿
 
 <div align="center">
 
 | Area | Focus |
 |:---:|:---|
-| 🧠 Computer Science | Strengthening core concepts |
-| 💻 C++ | Programming fundamentals and problem solving |
-| 🌐 Web Development | Building interactive applications |
-| 🚀 Projects | Turning ideas into functional software |
+| 🧠 Computer Science | Core CS concepts and problem solving |
+| 💻 C++ | C++ and programming fundamentals |
+| 🌐 Web Development | Front-end development and interactive applications |
+| 🚀 Projects | Turning ideas into software projects |
 | 🔐 Cybersecurity | Linux, networking and security fundamentals |
 
 </div>
 
 ---
 
-## 🐍 My Contribution Garden
+## ✿ My Contribution Garden ✿
 
 <div align="center">
 
@@ -214,11 +212,10 @@ An interactive freshman survival guide designed to make navigating university li
 
 ---
 
-## 💌 Thanks for Visiting!
+##  ✿ Thanks for Visiting!
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=rose_pine" />
 
 <br/><br/>
 
@@ -226,9 +223,6 @@ An interactive freshman survival guide designed to make navigating university li
 
 
 ✿　🌸　✿　🌸　✿　🌸　✿
-
-
-<img src="https://komarev.com/ghpvc/?username=Hijab-Fatima-26&style=for-the-badge&color=D987A7&label=LOVELY+VISITORS" />
 
 <sub>Made with ♡, curiosity and lots of debugging.</sub>
 
