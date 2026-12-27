@@ -20,7 +20,7 @@
 </a>
 
 <a href="https://www.linkedin.com/in/hijab-fatima-b80669458/">
-    <img src="https://img.shields.io/badge/%E2%9C%BF-Explore%20Repositories-E9AFC3?style=for-the-badge&labelColor=FCEBF1"/>
+    <img src="https://img.shields.io/badge/%E2%9C%BF-Linkedin%20Profile-E9AFC3?style=for-the-badge&labelColor=FCEBF1"/>
 </a>
 
 <br></br>
