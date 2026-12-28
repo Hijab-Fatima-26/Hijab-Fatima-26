@@ -164,17 +164,18 @@ More projects, experiments and ideas coming soon... 🌸
 
 <br/><br/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Hijab-Fatima-26&show_icons=true&theme=rose_pine&hide_border=true&rank_icon=github&include_all_commits=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Hijab-Fatima-26&show_icons=true&theme=rose&hide_border=true&rank_icon=github&include_all_commits=true" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hijab-Fatima-26&layout=compact&theme=rose_pine&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hijab-Fatima-26&layout=compact&theme=rose&hide_border=true" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Hijab-Fatima-26&theme=rose-pine&hide_border=true" />
+<img width="75%" src="https://streak-stats.demolab.com?user=Hijab-Fatima-26&theme=rose&hide_border=true" />
 
 <br/><br/>
 
 </div>
+
 
 ---
 
